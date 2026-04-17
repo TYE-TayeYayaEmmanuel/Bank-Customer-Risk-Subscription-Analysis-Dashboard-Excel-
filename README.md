@@ -149,17 +149,6 @@ _Interactive Excel dashboard showing customer segmentation, risk distribution, a
 
 ---
 
-## Project Structure
-
-```
-Bank-Customer-Analysis/
-│── Bank_Loan_Analysis_Project.xlsx
-│── dashboard.png
-│── README.md
-```
-
----
-
 ## Author
 
 **YAYA TAYE EMMANUEL**
