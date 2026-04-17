@@ -160,12 +160,13 @@ Bank-Customer-Analysis/
 
 ---
 
-## 👤 Author
+## Author
 
 **YAYA TAYE EMMANUEL**
 
 ---
 
-## 🔗 Project File
+## Project File
 
-* `Bank_Loan_Analysis_Project.xlsx`
+[Analysis_Project_File.xlsx](https://github.com/user-attachments/files/26828477/Analysis_Project_File.xlsx)
+
