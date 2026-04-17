@@ -134,6 +134,9 @@ Bank Marketing Dataset from the UCI Machine Learning Repository
 ---
 
 ## Dashboard Preview
+_Interactive Excel dashboard showing customer segmentation, risk distribution, and campaign performance_
+
+![image alt](https://github.com/TYE-TayeYayaEmmanuel/Bank-Customer-Risk-Subscription-Analysis-Dashboard-Excel-/blob/5cff67755236a1553029f397ac617d82a5cf07ba/Dashboard.png)
 
 ---
 
