@@ -2,6 +2,7 @@
 
 >  An Excel-based analytics project focused on optimizing customer targeting and risk assessment in banking.
 
+![image alt](https://github.com/TYE-TayeYayaEmmanuel/Bank-Customer-Risk-Subscription-Analysis-Dashboard-Excel-/blob/5cff67755236a1553029f397ac617d82a5cf07ba/Dashboard.png)
 ---
 
 ## Project Overview
