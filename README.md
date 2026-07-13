@@ -1,4 +1,4 @@
-# Bank Customer Risk & Subscription Analysis Dashboard (Excel)
+# Bank Customer Risk & Marketing Analytics Dashboard (Excel)
 
 >  An Excel-based analytics project focused on optimizing customer targeting and risk assessment in banking.
 
